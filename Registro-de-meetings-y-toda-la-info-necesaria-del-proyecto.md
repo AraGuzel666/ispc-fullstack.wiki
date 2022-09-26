@@ -1,1 +1,2 @@
-Welcome to the ispc-fullstack wiki!
+# Sprint 0
+26/9: Reunión TODOS
