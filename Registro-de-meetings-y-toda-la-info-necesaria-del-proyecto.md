@@ -1,2 +1,4 @@
-# Sprint 0
+## # Sprint 0
+
 26/9: Reunión TODOS
+
