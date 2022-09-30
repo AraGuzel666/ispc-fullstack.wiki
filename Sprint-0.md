@@ -4,3 +4,5 @@
 **26/9**: Reunión TODOS. Definimos como va a ser nuestra página web. Actualizamos el documento IEEE830.
 
 **27/9**: Reunión de 5 integrantes. Continuamos con la planificación de nuestra página web. Actualización el documento IEEE830.
+
+**30/9**: Tareas restantes asicrónicamente mediante grupo de whatsapp.
