@@ -5,4 +5,4 @@
 
 **27/9**: Reunión de 5 integrantes. Continuamos con la planificación de nuestra página web. Actualización el documento IEEE830.
 
-**30/9**: Tareas restantes asicrónicamente mediante grupo de whatsapp.
+**30/9**: Reunión de integrantes y tareas restantes asicrónicamente mediante grupo de whatsapp.
