@@ -6,3 +6,5 @@
 **27/9**: Reunión de 5 integrantes. Continuamos con la planificación de nuestra página web. Actualización el documento IEEE830.
 
 **30/9**: Reunión de integrantes y tareas restantes asicrónicamente mediante grupo de whatsapp.
+
+**03/10** Reunión de los integrante mediante discord para seguir con el proyecto y se actualiza el documento IEEE830
