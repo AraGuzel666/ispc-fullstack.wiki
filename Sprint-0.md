@@ -7,4 +7,4 @@
 
 **30/9**: Reunión de integrantes y tareas restantes asicrónicamente mediante grupo de whatsapp.
 
-**03/10** Reunión de los integrante mediante discord para seguir con el proyecto y se actualiza el documento IEEE830
+**03/10** Reunión de los integrante mediante discord para seguir con el proyecto, se actualiza el documento IEEE830 y también pensamos el diseño que le queremos dar a la web para el proyecto mascotillas
