@@ -1,1 +1,1 @@
-Aquí iremos completando las tareas del sprint 1
+Daily 6/10: Empezamos a confeccionar la página web y elegir el diseño.
