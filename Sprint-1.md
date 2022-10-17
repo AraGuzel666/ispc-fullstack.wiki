@@ -7,5 +7,5 @@ Daily 12/10: reunión por discord. Modelo conceptual (DER) - Modelo lógico (mod
 
 Daily 15/10: reunión de integrantes por discord. Diagrama de Clases (modelo de objetos).
 
-Daily 17/10: reunión por discord. Terminación de sprint 1. Actualización todo el front al repositorio grupal mediante commits, y luego merge en la rama main.
+Daily 17/10: reunión por discord. Terminación de sprint 1. Actualización de todo el front al repositorio grupal mediante commits, y luego merge en la rama main.
  
