@@ -8,7 +8,9 @@ Aquí iremos escribiendo las tareas del sprint 2:
 
 8-11: Reunión integrantes.
 
-9-11: Finalizando el wordpress.
+9-11: Finalizando el wordpress: 
+https://sgc.mascotillas.site/ (Wordpress)
+https://mascotillas.site/(Full stack)
 
 13-11: Se hacen algunos ajustes en la parte estetica del wordpress con los integrantes mediante discord.
 
