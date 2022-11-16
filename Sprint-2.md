@@ -16,4 +16,6 @@ https://mascotillas.site/(Full stack)
 
 14-11: Ajustes finales del proyecto y reunión.
 
+16/11: Reunión para comenzar el vídeo del proyecto final.
+
  
