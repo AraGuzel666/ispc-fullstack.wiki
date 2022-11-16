@@ -12,7 +12,7 @@ Aquí iremos escribiendo las tareas del sprint 2:
 https://sgc.mascotillas.site/ (Wordpress)
 https://mascotillas.site/(Full stack)
 
-13-11: Se hacen algunos ajustes en la parte estetica del wordpress con los integrantes mediante discord.
+13-11: Se hacen algunos ajustes en la parte estética del wordpress con los integrantes mediante discord.
 
 14-11: Ajustes finales del proyecto y reunión.
 
